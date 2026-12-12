@@ -148,6 +148,35 @@ footer { border-top: 1px solid var(--black); }
 }
 .popup-body h3 {
   margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500;
+
+/* Hover / click effect: selected career + future cards */
+.selected-card,
+.future-card {
+  outline: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.selected-card h2,
+.future-card h2 {
+  transition: color 0.25s ease;
+}
+.selected-card:hover,
+.selected-card:focus,
+.selected-card:active,
+.future-card:hover,
+.future-card:focus,
+.future-card:active {
+  transform: translateY(-6px);
+  box-shadow: 8px 8px 0 var(--brown);
+  border-color: var(--brown);
+}
+.selected-card:hover h2,
+.selected-card:focus h2,
+.selected-card:active h2,
+.future-card:hover h2,
+.future-card:focus h2,
+.future-card:active h2 {
+  color: var(--brown);
+}
   letter-spacing: 0.08em; text-transform: uppercase; color: var(--brown);
 }
 .popup-body h3:first-child { margin-top: 0; }
