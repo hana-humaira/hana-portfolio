@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill | Hana's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="skill.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <span class="brand">Hana's Portfolio</span>
+      <nav class="nav-links">
+        <a href="index.html">About</a>
+        <a href="career.html">Career</a>
+        <a href="skill.html" class="active">Skill</a>
+        <a href="plan.html">Plan</a>
+        <a href="reflection.html">Reflection</a>
+        <a href="evidence.html">Evidence</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-head">
+      <h1>My Transferable Skills<br><span>and Competency Gaps</span></h1>
+      <div class="line"></div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="skills">
+        <thead>
+          <tr>
+            <th scope="col" style="width: 19%">Career Requirement</th>
+            <th scope="col" style="width: 15%">My Current Capability</th>
+            <th scope="col" style="width: 24%">Evidence</th>
+            <th scope="col" style="width: 12%">Gap</th>
+            <th scope="col" style="width: 30%">Improvement Needed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Programming</th>
+            <td>Intermediate</td>
+            <td><button class="view-btn" data-skill="Programming" data-title="Ss project" data-img="programming.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Minor</span></td>
+            <td>Python for security data analysis</td>
+          </tr>
+          <tr>
+            <th scope="row">SQL/Database</th>
+            <td>Intermediate</td>
+            <td><button class="view-btn" data-skill="SQL/Database" data-title="Certificate SQL" data-img="sql.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Minor</span></td>
+            <td>Querying large security log data</td>
+          </tr>
+          <tr>
+            <th scope="row">Data Analysis</th>
+            <td>Basic</td>
+            <td><button class="view-btn" data-skill="Data Analysis" data-title="Certificate Excel" data-img="excel.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Moderate</span></td>
+            <td>Learn Power BI or Tableau for security dashboards</td>
+          </tr>
+          <tr>
+            <th scope="row">Networking Knowledge</th>
+            <td>Basic</td>
+            <td><button class="view-btn" data-skill="Networking Knowledge" data-title="Ss project" data-img="networking.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Moderate</span></td>
+            <td>TCP/IP, ports, protocols, traffic analysis (Wireshark)</td>
+          </tr>
+          <tr>
+            <th scope="row">Linux</th>
+            <td>Basic</td>
+            <td><button class="view-btn" data-skill="Linux" data-title="Ss project" data-img="linux.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Moderate</span></td>
+            <td>Practise Linux commands and log files</td>
+          </tr>
+          <tr>
+            <th scope="row">Problem solving</th>
+            <td>Good</td>
+            <td><button class="view-btn" data-skill="Problem solving" data-title="Final Year Project" data-img="problem-solving.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Minor</span></td>
+            <td>Apply to real security cases</td>
+          </tr>
+          <tr>
+            <th scope="row">Communication</th>
+            <td>Good</td>
+            <td><button class="view-btn" data-skill="Communication" data-title="Group project" data-img="communication.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Minor</span></td>
+            <td>Practise writing incident reports</td>
+          </tr>
+          <tr>
+            <th scope="row">Teamwork</th>
+            <td>Good</td>
+            <td><button class="view-btn" data-skill="Teamwork" data-title="Group project" data-img="teamwork.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Minor</span></td>
+            <td>Join security clubs or CTF teams</td>
+          </tr>
+          <tr>
+            <th scope="row">Attention to detail</th>
+            <td>Good</td>
+            <td><button class="view-btn" data-skill="Attention to detail" data-title="Ss subjek testing" data-img="testing.jpg"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button></td>
+            <td><span class="gap">Minor</span></td>
+            <td>Spot small unusual entries in logs</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>NUR HANA HUMAIRA</span>
+      <span>081510</span>
+    </div>
+  </footer>
+
+  <!-- Evidence popup -->
+  <dialog id="evidence-popup" class="popup">
+    <div class="popup-head">
+      <div>
+        <span id="popup-skill" class="popup-label"></span>
+        <h2 id="popup-title"></h2>
+      </div>
+      <button class="popup-close" aria-label="Close">×</button>
+    </div>
+    <div class="popup-body">
+      <img id="popup-img" src="" alt="">
+      <p id="popup-missing" class="missing" hidden>Evidence image coming soon.</p>
+    </div>
+  </dialog>
+
+  <script src="skill.js"></script>
+</body>
+</html>
