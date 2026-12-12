@@ -1,0 +1,113 @@
+/* Colours */
+:root {
+  --black: #1A1410;
+  --brown: #7A4E2D;
+  --line-soft: #E8DED4;
+  --text-soft: #3D3430;
+  --grey: #5C534D;
+  --white: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--white);
+  color: var(--black);
+}
+
+/* Top menu */
+header { border-bottom: 1px solid var(--black); }
+.nav {
+  max-width: 1200px; margin: 0 auto; padding: 18px 32px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+}
+.brand { font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 14px; font-weight: 500; }
+.nav-links a { color: var(--black); text-decoration: none; padding: 10px 0; }
+.nav-links a:hover,
+.nav-links a.active { color: var(--brown); border-bottom: 2px solid var(--brown); }
+
+/* Page layout */
+main {
+  max-width: 1200px; margin: 0 auto; padding: 80px 32px 96px;
+  display: flex; flex-direction: column; gap: 56px;
+}
+section { display: flex; flex-direction: column; gap: 40px; }
+.divider { border-top: 1px solid var(--black); padding-top: 56px; }
+
+/* Section titles */
+.section-head { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+h1, h2, h3 { margin: 0; font-family: 'Space Grotesk', sans-serif; }
+h1 { font-size: 60px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
+.big { font-size: 44px; line-height: 1.1; letter-spacing: -0.02em; }
+h1 span, .big span { color: var(--brown); }
+.line { width: 72px; height: 4px; background: var(--black); }
+
+/* Cards (shared) */
+.card {
+  background: var(--white); border: 1px solid var(--black); border-radius: 20px;
+  padding: 28px; display: flex; flex-direction: column; gap: 20px;
+  font-size: 14px; line-height: 1.55;
+}
+.card h2 { font-size: 26px; font-weight: 700; line-height: 1.15; }
+.num { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1; color: var(--brown); }
+.source { margin: 0; font-size: 12px; color: var(--grey); }
+
+/* Career exploration cards */
+.careers { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.careers .card { flex: 1 1 340px; min-width: 0; }
+.careers .card h2 { min-height: 60px; }
+
+.explore-btn {
+  align-self: flex-start; min-height: 44px; padding: 10px 20px;
+  background: var(--black); color: var(--white); border: none; border-radius: 999px;
+  font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.explore-btn:hover { background: var(--brown); }
+
+.details { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line-soft); padding-top: 20px; }
+.details[hidden] { display: none; }
+.details h3 {
+  margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--brown);
+}
+.details h3:first-child { margin-top: 0; }
+.details ul, .details ol { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+.details .source { margin-top: 12px; }
+
+/* Selected career card */
+.selected-card { width: 100%; max-width: 900px; margin: 0 auto; padding: 32px; }
+.points {
+  margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-soft);
+  font-size: 16px; line-height: 1.6; color: var(--text-soft);
+}
+.points li {
+  display: flex; flex-wrap: wrap; gap: 4px 16px;
+  padding: 12px 0; border-bottom: 1px solid var(--line-soft);
+}
+.points strong { flex: 0 0 220px; font-family: 'Space Grotesk', sans-serif; font-size: 15px; color: var(--brown); }
+.points span { flex: 1 1 280px; min-width: 0; }
+
+/* Future cards */
+.future { display: flex; flex-wrap: wrap; gap: 24px; }
+.future-card { flex: 1 1 420px; min-width: 0; padding: 32px; gap: 14px; }
+.future-card p { margin: 0; font-size: 16px; line-height: 1.7; color: var(--text-soft); }
+.future-card .source { margin-top: auto; font-size: 12px; color: var(--grey); }
+
+/* Footer */
+footer { border-top: 1px solid var(--black); }
+.footer-inner {
+  max-width: 1200px; margin: 0 auto; padding: 16px 32px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+  font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--grey);
+}
+
+/* Phone screens */
+@media (max-width: 600px) {
+  main { padding: 56px 20px; }
+  h1 { font-size: 42px; }
+  .big { font-size: 30px; }
+  .card { padding: 22px; }
+}
