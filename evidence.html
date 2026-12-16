@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence | Hana's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="evidence.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <span class="brand">Hana's Portfolio</span>
+      <nav class="nav-links">
+        <a href="index.html">About</a>
+        <a href="career.html">Career</a>
+        <a href="skill.html">Skill</a>
+        <a href="plan.html">Plan</a>
+        <a href="evidence.html" class="active">Evidence</a>
+        <a href="reflection.html">Reflection</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-head">
+      <h1>Supporting <span>Evidence</span></h1>
+      <div class="line"></div>
+    </div>
+
+    <div class="cards">
+
+      <button class="ecard" data-title="Job Advertisements"
+        data-img="job1.png,job2.png,job3.png">
+        <span class="thumb"></span>
+        <span class="ecard-title">Job Advertisements</span>
+      </button>
+
+      <button class="ecard" data-title="Career Websites"
+        data-img="career-web1.png,career-web2.png">
+        <span class="thumb"></span>
+        <span class="ecard-title">Career Websites</span>
+      </button>
+
+      <button class="ecard" data-title="CV / Resume"
+        data-img="cv.png">
+        <span class="thumb"></span>
+        <span class="ecard-title">CV / Resume</span>
+      </button>
+
+      <button class="ecard" data-title="LinkedIn Profile"
+        data-img="linkedin.png">
+        <span class="thumb"></span>
+        <span class="ecard-title">LinkedIn Profile</span>
+      </button>
+
+      <button class="ecard" data-title="Certificates"
+        data-img="cert-sql.png,cert-excel.png,cert-ai-safety.png,cert-digital-transformation.png,cert-agentic-ai.png,cert-generative-ai.png,cert-cloud-untuk-rakyat.png,cert-cybersafe.png,cert-create-website.png,cert-gnome.png,cert-multimedia-volunteer.png">
+        <span class="thumb"></span>
+        <span class="ecard-title">Certificates</span>
+      </button>
+
+      <button class="ecard" data-title="Personal Projects"
+        data-img="project1.png,project2.png">
+        <span class="thumb"></span>
+        <span class="ecard-title">Personal Projects</span>
+      </button>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>NUR HANA HUMAIRA</span>
+      <span>081510</span>
+    </div>
+  </footer>
+
+  <!-- Swipe popup -->
+  <dialog id="evidence-popup" class="popup">
+    <div class="popup-head">
+      <div>
+        <span class="popup-label">Evidence</span>
+        <h2 id="popup-title"></h2>
+      </div>
+      <button class="popup-close" aria-label="Close">×</button>
+    </div>
+
+    <div class="carousel">
+      <div id="slides" class="slides"></div>
+      <button class="arrow prev" aria-label="Previous">‹</button>
+      <button class="arrow next" aria-label="Next">›</button>
+    </div>
+
+    <div id="counter" class="counter"></div>
+  </dialog>
+
+  <script src="evidence.js"></script>
+</body>
+</html>
