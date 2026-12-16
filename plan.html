@@ -44,43 +44,71 @@
           <tr>
             <th scope="row">Improve security fundamentals</th>
             <td>Complete Cisco Networking Academy <em>Introduction to Cybersecurity</em> (free)</td>
-            <td>Certificate</td>
+            <td>
+              <div class="ev">Certificate
+                <button class="view-btn" data-skill="Improve security fundamentals" data-title="Certificate" data-img="cisco.png"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+              </div>
+            </td>
             <td class="date">Jan 2027</td>
           </tr>
           <tr>
             <th scope="row">Learn Python for data analysis</th>
             <td>Take a free Python course and practise analysing log files</td>
-            <td>Course certificate + Python scripts on GitHub</td>
+            <td>
+              <div class="ev">Course certificate + Python scripts on GitHub
+                <button class="view-btn" data-skill="Learn Python for data analysis" data-title="Course certificate + Python scripts" data-img="python.png"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+              </div>
+            </td>
             <td class="date">Mar 2027</td>
           </tr>
           <tr>
             <th scope="row">Improve networking knowledge</th>
             <td>Practise capturing and analysing network traffic with Wireshark</td>
-            <td>Lab screenshots + notes</td>
+            <td>
+              <div class="ev">Lab screenshots + notes
+                <button class="view-btn" data-skill="Improve networking knowledge" data-title="Lab screenshots + notes" data-img="wireshark.png"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+              </div>
+            </td>
             <td class="date">Mar 2027</td>
           </tr>
           <tr>
             <th scope="row">Learn SIEM tools</th>
             <td>Complete Splunk free training courses</td>
-            <td>Splunk course certificates</td>
+            <td>
+              <div class="ev">Splunk course certificates
+                <button class="view-btn" data-skill="Learn SIEM tools" data-title="Splunk course certificates" data-img="splunk.png"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+              </div>
+            </td>
             <td class="date">Apr 2027</td>
           </tr>
           <tr>
             <th scope="row">Build an online presence</th>
             <td>Create a LinkedIn profile and GitHub portfolio</td>
-            <td>LinkedIn</td>
+            <td>
+              <div class="ev">LinkedIn
+                <button class="view-btn" data-skill="Build an online presence" data-title="LinkedIn" data-img="linkedin.png"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+              </div>
+            </td>
             <td class="date">Jan 2027</td>
           </tr>
           <tr>
             <th scope="row">Get a security certification</th>
             <td>Study for and pass CompTIA Security+</td>
-            <td>Security+ certificate</td>
+            <td>
+              <div class="ev">Security+ certificate
+                <button class="view-btn" data-skill="Get a security certification" data-title="Security+ certificate" data-img="securityplus.png"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+              </div>
+            </td>
             <td class="date">Dec 2027</td>
           </tr>
           <tr>
             <th scope="row">Learn cloud security</th>
             <td>Complete AWS Cloud Quest: Security and earn the AWS Security Champion badge</td>
-            <td>AWS digital badge</td>
+            <td>
+              <div class="ev">AWS digital badge
+                <button class="view-btn" data-skill="Learn cloud security" data-title="AWS digital badge" data-img="aws.png"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+              </div>
+            </td>
             <td class="date">Sep 2027</td>
           </tr>
         </tbody>
@@ -95,5 +123,21 @@
     </div>
   </footer>
 
+  <!-- Evidence popup -->
+  <dialog id="evidence-popup" class="popup">
+    <div class="popup-head">
+      <div>
+        <span id="popup-skill" class="popup-label"></span>
+        <h2 id="popup-title"></h2>
+      </div>
+      <button class="popup-close" aria-label="Close">×</button>
+    </div>
+    <div class="popup-body">
+      <div id="popup-images" class="popup-images"></div>
+      <p id="popup-missing" class="missing" hidden>Evidence image coming soon.</p>
+    </div>
+  </dialog>
+
+  <script src="plan.js"></script>
 </body>
 </html>
