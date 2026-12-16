@@ -144,3 +144,17 @@ footer { border-top: 1px solid var(--black); }
   main { padding: 56px 20px; }
   h1 { font-size: 36px; }
 }
+
+/* Several images in one popup */
+.popup-images {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.popup-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+}
