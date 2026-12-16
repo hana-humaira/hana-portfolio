@@ -211,10 +211,13 @@ footer { border-top: 1px solid var(--black); }
   font-size: 15px; line-height: 1.65; color: #3D3430;
   transition: background 0.2s ease;
 }
-.ref-list li:last-child { border-bottom: none; }
-.ref-list li:hover { background: var(--brown-pale); }
-.ref-list a { color: var(--brown); word-break: break-all; }
-.ref-list a:hover { color: var(--black); }
+.ref-list li {
+  padding: 12px 0 12px 28px; text-indent: -28px;   /* APA hanging indent */
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 12px; line-height: 1.6; color: #3D3430;
+  transition: background 0.2s ease;
+}
+.ref-list a { color: var(--brown); overflow-wrap: anywhere;}
 
 @media (max-width: 600px) {
   .references h2 { font-size: 40px; }
